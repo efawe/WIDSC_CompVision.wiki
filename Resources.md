@@ -5,7 +5,8 @@
 ## **Links:**
 - [Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning)
 - [Image Segmentation using Python’s scikit-image module](https://towardsdatascience.com/image-segmentation-using-pythons-scikit-image-module-533a61ecc980)
-- [Mini workshop]:(https://datacircles.org/events-list/github-mini-workshop)
+- [Mini workshop](https://datacircles.org/events-list/github-mini-workshop)
+- [SHAP/Explainable DL](https://medium.com/google-developer-experts/interpreting-deep-learning-models-for-computer-vision-f95683e23c1d)
 
 ## **Collab notebook:**
 - [Intro-computer-vision-1](https://colab.research.google.com/drive/1fDjWcggt9mypeEkMgpR0OuRfR24ftExw?usp=sharing)
