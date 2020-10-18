@@ -1,3 +1,1 @@
-Resources
-
-Meeting Notes 
+Placeholderhttps://datacircles.org/events-list/github-mini-workshop
