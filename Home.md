@@ -1,6 +1,7 @@
 Welcome to the WIDSC_CompVision wiki!
 
-Part of the Women In Data Science Seattle group. We are working on trying to make use of the Nasa images in generating some computer vision insights
+Part of the Women In Data Science Seattle group. 
+We are working on trying to make use of the Nasa images in generating some computer vision insights. This page is to contain our thoughts and progress throughout the project
 
 Members:
  Jamie Shaffer
